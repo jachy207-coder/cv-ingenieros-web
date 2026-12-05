@@ -173,6 +173,37 @@
   // Abrir la intranet directamente con cesarvallejoingenieros.com/#intranet
   if (location.hash === "#intranet") openModal();
 
+  /* ---------- Galería con visor ---------- */
+  var lb = $("#lightbox");
+  var items = $$("#gallery a");
+  var idx = 0, lbLast = null;
+  var showLb = function (i) {
+    idx = (i + items.length) % items.length;
+    var a = items[idx], img = $("img", a);
+    $("#lightboxImg").src = a.getAttribute("href");
+    $("#lightboxImg").alt = img.alt;
+    $("#lightboxCap").textContent = img.alt;
+  };
+  var closeLb = function () { lb.hidden = true; document.body.classList.remove("modal-open"); if (lbLast) lbLast.focus(); };
+  if (lb && items.length) {
+    items.forEach(function (a, i) {
+      a.addEventListener("click", function (e) {
+        e.preventDefault(); lbLast = a; showLb(i);
+        lb.hidden = false; document.body.classList.add("modal-open"); $(".lightbox__close", lb).focus();
+      });
+    });
+    $(".lightbox__prev", lb).addEventListener("click", function () { showLb(idx - 1); });
+    $(".lightbox__next", lb).addEventListener("click", function () { showLb(idx + 1); });
+    $(".lightbox__close", lb).addEventListener("click", closeLb);
+    lb.addEventListener("click", function (e) { if (e.target === lb) closeLb(); });
+    document.addEventListener("keydown", function (e) {
+      if (lb.hidden) return;
+      if (e.key === "Escape") closeLb();
+      if (e.key === "ArrowLeft") showLb(idx - 1);
+      if (e.key === "ArrowRight") showLb(idx + 1);
+    });
+  }
+
   /* ---------- Formulario de admisión → WhatsApp ---------- */
   var form = $("#admisionForm");
   if (form) {

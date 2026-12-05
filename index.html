@@ -33,6 +33,8 @@
     "alternateName": "IEP CV Ingenieros",
     "slogan": "Del Colegio a la Universidad",
     "url": "https://cesarvallejoingenieros.com/",
+    "email": "cvingenieros1@gmail.com",
+    "sameAs": ["https://www.facebook.com/cvingenierosuni/"],
     "logo": "https://cesarvallejoingenieros.com/assets/img/escudo.png",
     "department": [
       {
@@ -308,28 +310,41 @@
           <p>Espacios preparados para aprender y una comunidad que celebra cada logro.</p>
         </header>
 
-        <!-- Para usar fotos reales: agrega style="--bg:url('assets/img/galeria/aulas.webp')" a cada .tile -->
+        <!-- Para cambiar una foto: reemplaza el archivo en assets/img/galeria/ manteniendo el mismo nombre -->
         <div class="tiles">
-          <article class="tile tile--a reveal">
+          <article class="tile tile--a tile--photo reveal">
+            <img class="tile__img" src="assets/img/galeria/aula-primaria-sm.webp" alt="" loading="lazy" width="700" height="525">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M21 3H3a1 1 0 0 0-1 1v12a1 1 0 0 0 1 1h7v2H8v2h8v-2h-2v-2h7a1 1 0 0 0 1-1V4a1 1 0 0 0-1-1Zm-1 12H4V5h16v10Z"/></svg>
             <h3>Aulas equipadas</h3>
-            <p>Ambientes cómodos, iluminados y con grupos de máximo 25 estudiantes.</p>
+            <p>Ambientes iluminados y ventilados, con cámaras de seguridad y grupos de máximo 25 estudiantes.</p>
           </article>
           <article class="tile tile--b reveal">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 5h16v10H4V5Zm-2 12h20v2H2v-2Zm4-10v6h12V7H6Z"/></svg>
             <h3>Sala de cómputo</h3>
             <p>Tecnología al servicio del aprendizaje y las competencias digitales.</p>
           </article>
-          <article class="tile tile--c reveal">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2Zm6.9 6h-2.95a15.7 15.7 0 0 0-1.38-3.56A8 8 0 0 1 18.9 8ZM12 4.04A14 14 0 0 1 13.91 8h-3.82A14 14 0 0 1 12 4.04ZM4.26 14a7.9 7.9 0 0 1 0-4h3.38a16.5 16.5 0 0 0 0 4H4.26Zm.82 2h2.95a15.7 15.7 0 0 0 1.38 3.56A8 8 0 0 1 5.08 16ZM8.03 8H5.08a8 8 0 0 1 4.33-3.56A15.7 15.7 0 0 0 8.03 8ZM12 19.96A14 14 0 0 1 10.09 16h3.82A14 14 0 0 1 12 19.96ZM14.34 14H9.66a14.7 14.7 0 0 1 0-4h4.68a14.7 14.7 0 0 1 0 4Zm.25 5.56A15.7 15.7 0 0 0 15.97 16h2.95a8 8 0 0 1-4.33 3.56ZM16.36 14a16.5 16.5 0 0 0 0-4h3.38a7.9 7.9 0 0 1 0 4h-3.38Z"/></svg>
-            <h3>Patio y deporte</h3>
-            <p>Espacio para la recreación, el deporte y la sana convivencia.</p>
+          <article class="tile tile--c tile--photo reveal">
+            <img class="tile__img" src="assets/img/galeria/zona-juegos-sm.webp" alt="" loading="lazy" width="525" height="700">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2Zm-4 6.5A1.5 1.5 0 1 1 9.5 10 1.5 1.5 0 0 1 8 8.5Zm4 9.5a5.5 5.5 0 0 1-5-3.2h10A5.5 5.5 0 0 1 12 18Zm4-8a1.5 1.5 0 1 1 1.5-1.5A1.5 1.5 0 0 1 16 10Z"/></svg>
+            <h3>Patio y zona de juegos</h3>
+            <p>Grass sintético y juegos seguros para que los más pequeños aprendan jugando.</p>
           </article>
           <article class="tile tile--d reveal">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16 11a3 3 0 1 0-3-3 3 3 0 0 0 3 3Zm-8 0a3 3 0 1 0-3-3 3 3 0 0 0 3 3Zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5C15 14.17 10.33 13 8 13Zm8 0c-.29 0-.62.02-.97.05A4.22 4.22 0 0 1 17 16.5V19h6v-2.5c0-2.33-4.67-3.5-7-3.5Z"/></svg>
             <h3>Integración y confraternidad</h3>
             <p>Paseos, Día de la Madre, Día del Padre, aniversario y actividades que unen a la familia CV.</p>
           </article>
+        </div>
+
+        <!-- GALERÍA: para agregar una foto, copia un <figure> y cambia la imagen (versión -sm para la miniatura) -->
+        <h3 class="gallery__title reveal">Conoce nuestras instalaciones</h3>
+        <div class="gallery" id="gallery">
+          <figure class="gallery__item gallery__item--wide reveal"><a href="assets/img/galeria/aula-primaria-2.webp"><img src="assets/img/galeria/aula-primaria-2-sm.webp" alt="Aula de primaria decorada y equipada" loading="lazy" width="700" height="525"></a><figcaption>Aulas de primaria</figcaption></figure>
+          <figure class="gallery__item reveal"><a href="assets/img/galeria/zona-juegos-2.webp"><img src="assets/img/galeria/zona-juegos-2-sm.webp" alt="Zona de juegos de inicial con grass sintético" loading="lazy" width="525" height="700"></a><figcaption>Zona de juegos</figcaption></figure>
+          <figure class="gallery__item reveal"><a href="assets/img/galeria/aula-inicial-2.webp"><img src="assets/img/galeria/aula-inicial-2-sm.webp" alt="Aula de inicial con materiales educativos" loading="lazy" width="525" height="700"></a><figcaption>Materiales de inicial</figcaption></figure>
+          <figure class="gallery__item gallery__item--wide reveal"><a href="assets/img/galeria/aula-inicial.webp"><img src="assets/img/galeria/aula-inicial-sm.webp" alt="Aula de inicial con mesas de colores" loading="lazy" width="700" height="525"></a><figcaption>Aula de inicial</figcaption></figure>
+          <figure class="gallery__item gallery__item--wide reveal"><a href="assets/img/galeria/aula-primaria-3.webp"><img src="assets/img/galeria/aula-primaria-3-sm.webp" alt="Aula con pizarra y material didáctico" loading="lazy" width="700" height="525"></a><figcaption>Material didáctico en cada aula</figcaption></figure>
+          <figure class="gallery__item gallery__item--wide reveal"><a href="assets/img/galeria/aula-primaria.webp"><img src="assets/img/galeria/aula-primaria-sm.webp" alt="Aula amplia con carpetas y ventilación" loading="lazy" width="700" height="525"></a><figcaption>Aulas amplias y ventiladas</figcaption></figure>
         </div>
       </div>
     </section>
@@ -501,8 +516,9 @@
 
           <article class="campus reveal">
             <div class="campus__map">
+              <!-- MAPA EXACTO: en Google Maps abre la sede › Compartir › Insertar un mapa › copia solo el valor de src="..." y pégalo abajo -->
               <iframe title="Mapa Sede Monteazul — San Martín de Porres" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
-                src="https://www.google.com/maps?q=Av.+San+Jose,+Monteazul,+San+Martin+de+Porres,+Lima,+Peru&output=embed"></iframe>
+                src="https://www.google.com/maps?q=Av.+San+Jos%C3%A9+Mz.+A+Lt.+7,+Monteazul,+San+Mart%C3%ADn+de+Porres,+Lima,+Per%C3%BA&output=embed"></iframe>
             </div>
             <div class="campus__body">
               <h3>Sede Monteazul</h3>
@@ -510,7 +526,7 @@
               <p class="campus__levels">Informes e inscripciones</p>
               <div class="campus__actions">
                 <a class="btn btn--wa" data-wa="monteazul" href="https://wa.me/51919147457" target="_blank" rel="noopener">WhatsApp 919 147 457</a>
-                <a class="btn btn--outline-dark" href="https://www.google.com/maps/search/?api=1&query=Av.+San+Jose+Monteazul+San+Martin+de+Porres" target="_blank" rel="noopener">Cómo llegar</a>
+                <a class="btn btn--outline-dark" href="https://maps.app.goo.gl/5uiJoM2iyryMuxAF8" target="_blank" rel="noopener">Cómo llegar</a>
               </div>
               <p class="campus__mail" data-mail="monteazul" hidden></p>
             </div>
@@ -540,7 +556,7 @@
         <button type="button" class="link js-open-intranet">Intranet</button>
       </nav>
       <div class="footer__contact">
-        <p><b>Sede UNI</b><br>Av. Gerardo Unger 1375 · 915 156 667</p>
+        <p><b>Sede UNI</b><br>Av. Gerardo Unger 1375 · 915 156 667<br><a href="mailto:cvingenieros1@gmail.com">cvingenieros1@gmail.com</a></p>
         <p><b>Sede Monteazul</b><br>Av. San José Mz. A Lt. 7, SMP · 919 147 457</p>
       </div>
     </div>
@@ -586,6 +602,14 @@
       <p class="modal__soon" id="intranetSoon" hidden>🔧 La intranet estará disponible muy pronto. Para consultas sobre notas, comunícate con tu sede.</p>
       <p class="modal__note">Las cuentas de acceso las crea el colegio. ¿No tienes usuario? Solicítalo en secretaría.</p>
     </div>
+  </div>
+
+  <!-- ================= VISOR DE FOTOS ================= -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Foto ampliada" hidden>
+    <button class="lightbox__btn lightbox__close" type="button" aria-label="Cerrar">&times;</button>
+    <button class="lightbox__btn lightbox__prev" type="button" aria-label="Foto anterior">&#8249;</button>
+    <figure><img id="lightboxImg" src="" alt=""><figcaption id="lightboxCap"></figcaption></figure>
+    <button class="lightbox__btn lightbox__next" type="button" aria-label="Foto siguiente">&#8250;</button>
   </div>
 
   <script src="assets/js/config.js"></script>
