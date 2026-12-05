@@ -1,0 +1,49 @@
+# ==========================================================================
+# Hostinger (Apache/LiteSpeed) — César Vallejo Ingenieros
+# ==========================================================================
+RewriteEngine On
+
+# 1) Forzar HTTPS
+RewriteCond %{HTTPS} off
+RewriteRule ^(.*)$ https://%{HTTP_HOST}/$1 [L,R=301]
+
+# 2) Quitar "www" (cesarvallejoingenieros.com como dominio principal)
+RewriteCond %{HTTP_HOST} ^www\.(.+)$ [NC]
+RewriteRule ^(.*)$ https://%1/$1 [L,R=301]
+
+# 3) Atajo cesarvallejoingenieros.com/intranet
+#    Mientras el sistema no esté listo, abre el selector de la landing.
+#    Cuando tengas el enlace del sistema, reemplaza el destino, por ejemplo:
+#    RewriteRule ^intranet/?$ https://intranet.cesarvallejoingenieros.com/ [L,R=302]
+RewriteRule ^intranet/?$ /#intranet [L,R=302,NE]
+
+# 4) No mostrar listados de carpetas + página 404 propia
+Options -Indexes
+ErrorDocument 404 /404.html
+
+# 5) Caché del navegador (carga más rápida)
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType image/webp "access plus 30 days"
+  ExpiresByType image/png  "access plus 30 days"
+  ExpiresByType image/jpeg "access plus 30 days"
+  ExpiresByType text/css   "access plus 7 days"
+  ExpiresByType application/javascript "access plus 1 day"
+  ExpiresByType text/html  "access plus 0 seconds"
+</IfModule>
+
+# 6) Compresión
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/css application/javascript image/svg+xml
+</IfModule>
+
+# 7) Cabeceras de seguridad básicas
+<IfModule mod_headers.c>
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set X-Frame-Options "SAMEORIGIN"
+</IfModule>
+
+# 8) No servir archivos internos del repositorio
+RedirectMatch 404 /\.git
+RedirectMatch 404 /README\.md$
