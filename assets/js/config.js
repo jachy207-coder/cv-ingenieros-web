@@ -12,8 +12,8 @@ window.CV_CONFIG = {
      Mientras esté vacío (""), el botón mostrará "Muy pronto".
      Ejemplo: "https://intranet.cesarvallejoingenieros.com/login"            */
   intranet: {
-    estudiante:    "",   // acceso de estudiantes / apoderados (notas)
-    administrador: ""    // acceso administrativo / docentes
+    estudiante:    "https://cvi-app-staging.cvi-plataforma.workers.dev/portal",   // acceso de estudiantes / apoderados (notas)
+    administrador: "https://cvi-app-staging.cvi-plataforma.workers.dev/"          // acceso administrativo / docentes
   },
 
   /* ---------- SEDES Y WHATSAPP ----------

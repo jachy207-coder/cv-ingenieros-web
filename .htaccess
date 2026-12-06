@@ -15,7 +15,7 @@ RewriteRule ^(.*)$ https://%1/$1 [L,R=301]
 #    Mientras el sistema no esté listo, abre el selector de la landing.
 #    Cuando tengas el enlace del sistema, reemplaza el destino, por ejemplo:
 #    RewriteRule ^intranet/?$ https://intranet.cesarvallejoingenieros.com/ [L,R=302]
-RewriteRule ^intranet/?$ /#intranet [L,R=302,NE]
+RewriteRule ^intranet/?$ https://cvi-app-staging.cvi-plataforma.workers.dev/ [L,R=302]
 
 # 4) No mostrar listados de carpetas + página 404 propia
 Options -Indexes
